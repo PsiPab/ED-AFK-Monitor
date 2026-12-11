@@ -2,6 +2,10 @@
 ED AFK Monitor Changelog
 ========================
 
+v261211
+-------
+- Fix bounty values for Law & Disorder update
+
 v261017
 -------
 - Live monitoring of session stats to Discord

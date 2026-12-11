@@ -28,7 +28,7 @@ def fallover(message):
 # Internals
 DEBUG_MODE = False
 DISCORD_TEST = False
-VERSION = 261017
+VERSION = 261211
 GITHUB_REPO = "PsiPab/ED-AFK-Monitor"
 DUPE_MAX = 5
 FUEL_LOW = 0.2		# 20%
@@ -778,7 +778,7 @@ def processevent(line):
                         log = conf_log_levels["KillHard"]
                         hard = " ☠️"
                     
-                    bountyvalue = j["Rewards"][0]["Reward"]
+                    bountyvalue = j.get("TotalReward", 0)
                     ship = j["Target_Localised"] if "Target_Localised" in j else j["Target"].title()
                 else:
                     bountyvalue = j["Reward"]
